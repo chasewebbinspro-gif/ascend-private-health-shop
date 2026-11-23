@@ -5587,7 +5587,7 @@ const PLANS_DATA = {
     // AmeriBenefit Plan (association-based, self-employed / business owners) — added 2026-11-10
     {
       "id": "ameribenefit-cat-10000",
-    "spdUrl": "docs/plan-documents/ameribenefit-cat-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-cat-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Catastrophic",
@@ -5752,9 +5752,8 @@ const PLANS_DATA = {
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-cat-10000-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-cat-10000-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-cat-10000-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-cat-10000-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -5766,7 +5765,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-mm-5500",
-    "spdUrl": "docs/plan-documents/ameribenefit-mm-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-mm-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Major Medical",
@@ -5931,9 +5930,8 @@ const PLANS_DATA = {
         "Rx: $20 generic / $180 preferred brand / $220 non-preferred brand",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-mm-5500-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-mm-5500-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-mm-5500-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-mm-5500-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -5945,7 +5943,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-mm-8300",
-    "spdUrl": "docs/plan-documents/ameribenefit-mm-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-mm-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Major Medical",
@@ -6110,9 +6108,8 @@ const PLANS_DATA = {
         "Rx: $20 generic / $180 preferred brand / $220 non-preferred brand; GLP-1 $550 copay",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-mm-8300-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-mm-8300-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-mm-8300-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-mm-8300-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -6124,7 +6121,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-mm-2700",
-    "spdUrl": "docs/plan-documents/ameribenefit-mm-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-mm-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Major Medical",
@@ -6244,9 +6241,8 @@ const PLANS_DATA = {
         "Elective surgeries/procedures not covered the first 90 days",
         "Available for Tier 1 and Tier 2 health ratings only"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-mm-2700-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-mm-2700-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-mm-2700-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-mm-2700-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -6258,7 +6254,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-hsa-4500",
-    "spdUrl": "docs/plan-documents/ameribenefit-hsa-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-hsa-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "HSA",
@@ -6423,9 +6419,8 @@ const PLANS_DATA = {
         "Rx after deductible: $20 generic / $180 preferred brand / $220 non-preferred brand",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-hsa-4500-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-hsa-4500-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-hsa-4500-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-hsa-4500-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -6437,7 +6432,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-hsa-8000",
-    "spdUrl": "docs/plan-documents/ameribenefit-hsa-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-hsa-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "HSA",
@@ -6602,9 +6597,8 @@ const PLANS_DATA = {
         "Rx after deductible: $20 generic / $180 preferred brand / $220 non-preferred brand",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-hsa-8000-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-hsa-8000-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-hsa-8000-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-hsa-8000-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -6616,7 +6610,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-copay-2500",
-    "spdUrl": "docs/plan-documents/ameribenefit-copay-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-copay-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Copay PPO",
@@ -6781,9 +6775,8 @@ const PLANS_DATA = {
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-copay-2500-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-copay-2500-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-copay-2500-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-copay-2500-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -6795,7 +6788,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-copay-1750",
-    "spdUrl": "docs/plan-documents/ameribenefit-copay-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-copay-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Copay PPO",
@@ -6915,9 +6908,8 @@ const PLANS_DATA = {
         "Elective surgeries/procedures not covered the first 90 days",
         "Available for Tier 1 and Tier 2 health ratings only"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-copay-1750-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-copay-1750-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-copay-1750-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-copay-1750-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -6929,7 +6921,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-copay-4250",
-    "spdUrl": "docs/plan-documents/ameribenefit-copay-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-copay-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Copay PPO",
@@ -7094,9 +7086,8 @@ const PLANS_DATA = {
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-copay-4250-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-copay-4250-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-copay-4250-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-copay-4250-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -7108,7 +7099,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-vl-2750",
-    "spdUrl": "docs/plan-documents/ameribenefit-vl-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-vl-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Visit-Limited",
@@ -7273,9 +7264,8 @@ const PLANS_DATA = {
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-vl-2750-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-vl-2750-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-vl-2750-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-vl-2750-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -7287,7 +7277,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-vl-1250",
-    "spdUrl": "docs/plan-documents/ameribenefit-vl-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-vl-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Visit-Limited",
@@ -7407,9 +7397,8 @@ const PLANS_DATA = {
         "Elective surgeries/procedures not covered the first 90 days",
         "Available for Tier 1 and Tier 2 health ratings only"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-vl-1250-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-vl-1250-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-vl-1250-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-vl-1250-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
@@ -7421,7 +7410,7 @@ const PLANS_DATA = {
     },
     {
       "id": "ameribenefit-vl-3900",
-    "spdUrl": "docs/plan-documents/ameribenefit-vl-spd.pdf",
+    "spdUrl": "docs/plan-documents/ameribenefit-vl-spd-2027.pdf",
       "program": "ameribenefit",
       "category": "major-medical",
       "subType": "Visit-Limited",
@@ -7586,9 +7575,8 @@ const PLANS_DATA = {
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
-      "brochureUrl": "docs/sbc/ameribenefit-vl-3900-sbc.pdf",
-      "sbcUrl": "docs/sbc/ameribenefit-vl-3900-sbc-2026.pdf",
-    "sbc2027Url": "docs/sbc/ameribenefit-vl-3900-sbc-2027.pdf",
+      "brochureUrl": null,
+      "sbcUrl": "docs/sbc/ameribenefit-vl-3900-sbc-2027.pdf",
       "extraDocs": [
         {
           "label": "Association Plan Comparison (Basic / Plus / Preferred)",
