@@ -5917,7 +5917,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 5500,
-      "outOfPocketMax": 9000,
+      "outOfPocketMax": 10200,
       "states": [
         "ALL"
       ],
@@ -5925,9 +5925,9 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$5,500 individual / $11,000 family deductible; 80/20 coinsurance in-network",
         "$50 primary care / $75 specialist / $90 urgent care copay",
-        "$9,000 individual / $18,000 family out-of-pocket max (in-network)",
+        "$10,200 individual / $20,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
-        "Rx: $20 generic / $180 preferred brand / $220 non-preferred brand",
+        "Rx: $20 generic / preferred brand not covered / $220 non-preferred brand / $550 specialty",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
       "brochureUrl": null,
@@ -6095,7 +6095,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 8300,
-      "outOfPocketMax": 8300,
+      "outOfPocketMax": 10200,
       "states": [
         "ALL"
       ],
@@ -6103,9 +6103,9 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$8,300 individual / $16,600 family deductible; 100/0 coinsurance in-network",
         "$50 primary care / $75 specialist / $90 urgent care copay",
-        "$8,300 individual / $16,600 family out-of-pocket max (in-network)",
+        "$10,200 individual / $20,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
-        "Rx: $20 generic / $180 preferred brand / $220 non-preferred brand; GLP-1 $550 copay",
+        "Rx: $20 generic / preferred brand not covered / $220 non-preferred brand / $550 specialty; GLP-1 $550 copay",
         "Elective surgeries/procedures not covered the first 90 days"
       ],
       "brochureUrl": null,
@@ -6227,7 +6227,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 2700,
-      "outOfPocketMax": 9000,
+      "outOfPocketMax": 10200,
       "states": [
         "ALL"
       ],
@@ -6235,9 +6235,9 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$2,700 individual / $5,400 family deductible; 80/20 coinsurance in-network",
         "$50 primary care / $75 specialist / $90 urgent care copay",
-        "$9,000 individual / $18,000 family out-of-pocket max (in-network)",
+        "$10,200 individual / $20,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
-        "Rx: $20 generic / $180 preferred brand / $220 non-preferred brand; GLP-1 $550 copay",
+        "Rx: $20 generic / preferred brand not covered / $220 non-preferred brand / $550 specialty; GLP-1 $550 copay",
         "Elective surgeries/procedures not covered the first 90 days",
         "Available for Tier 1 and Tier 2 health ratings only"
       ],
@@ -6406,7 +6406,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 4500,
-      "outOfPocketMax": 9000,
+      "outOfPocketMax": 8700,
       "states": [
         "ALL"
       ],
@@ -6414,7 +6414,7 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$4,500 individual / $9,000 family deductible; 80/20 coinsurance in-network",
         "Office visits: 20% after deductible (HSA-qualified)",
-        "$9,000 individual / $18,000 family out-of-pocket max (in-network)",
+        "$8,700 individual / $17,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Rx after deductible: $20 generic / $180 preferred brand / $220 non-preferred brand",
         "Elective surgeries/procedures not covered the first 90 days"
@@ -6584,7 +6584,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 8000,
-      "outOfPocketMax": 9000,
+      "outOfPocketMax": 8700,
       "states": [
         "ALL"
       ],
@@ -6592,7 +6592,7 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$8,000 individual / $16,000 family deductible; 80/20 coinsurance in-network",
         "Office visits: 20% after deductible (HSA-qualified)",
-        "$9,000 individual / $18,000 family out-of-pocket max (in-network)",
+        "$8,700 individual / $17,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Rx after deductible: $20 generic / $180 preferred brand / $220 non-preferred brand",
         "Elective surgeries/procedures not covered the first 90 days"
@@ -6762,7 +6762,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 2500,
-      "outOfPocketMax": 9200,
+      "outOfPocketMax": 10200,
       "states": [
         "ALL"
       ],
@@ -6770,7 +6770,7 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$2,500 individual / $5,000 family deductible; 80/20 coinsurance in-network",
         "$50 primary care / $75 specialist / $90 urgent care copay",
-        "$9,200 individual / $18,400 family out-of-pocket max (in-network)",
+        "$10,200 individual / $20,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
@@ -6894,7 +6894,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 1750,
-      "outOfPocketMax": 9200,
+      "outOfPocketMax": 10200,
       "states": [
         "ALL"
       ],
@@ -6902,7 +6902,7 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$1,750 individual / $3,500 family deductible; 80/20 coinsurance in-network",
         "$50 primary care / $75 specialist / $90 urgent care copay",
-        "$9,200 individual / $18,400 family out-of-pocket max (in-network)",
+        "$10,200 individual / $20,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days",
@@ -7073,7 +7073,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 4250,
-      "outOfPocketMax": 9200,
+      "outOfPocketMax": 10200,
       "states": [
         "ALL"
       ],
@@ -7081,7 +7081,7 @@ const PLANS_DATA = {
         "Cigna PPO network with out-of-network coverage — no referral needed",
         "$4,250 individual / $8,500 family deductible; 80/20 coinsurance in-network",
         "$50 primary care / $75 specialist / $90 urgent care copay",
-        "$9,200 individual / $18,400 family out-of-pocket max (in-network)",
+        "$10,200 individual / $20,400 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
@@ -7251,7 +7251,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 2750,
-      "outOfPocketMax": 10600,
+      "outOfPocketMax": 12000,
       "states": [
         "ALL"
       ],
@@ -7259,7 +7259,7 @@ const PLANS_DATA = {
         "PHCS PPO network — in-network coverage only",
         "$2,750 individual / $5,500 family deductible",
         "$50 primary care / $75 specialist / $90 urgent care copay — 12 visits per year combined",
-        "$10,600 individual / $21,200 family out-of-pocket max (in-network)",
+        "$12,000 individual / $24,000 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
@@ -7383,7 +7383,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 1250,
-      "outOfPocketMax": 10600,
+      "outOfPocketMax": 12000,
       "states": [
         "ALL"
       ],
@@ -7391,7 +7391,7 @@ const PLANS_DATA = {
         "PHCS PPO network — in-network coverage only",
         "$1,250 individual / $2,500 family deductible",
         "$50 primary care / $75 specialist / $90 urgent care copay — 12 visits per year combined",
-        "$10,600 individual / $21,200 family out-of-pocket max (in-network)",
+        "$12,000 individual / $24,000 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days",
@@ -7562,7 +7562,7 @@ const PLANS_DATA = {
         }
       },
       "deductible": 3900,
-      "outOfPocketMax": 10600,
+      "outOfPocketMax": 12000,
       "states": [
         "ALL"
       ],
@@ -7570,7 +7570,7 @@ const PLANS_DATA = {
         "PHCS PPO network — in-network coverage only",
         "$3,900 individual / $7,800 family deductible",
         "$50 primary care / $75 specialist / $90 urgent care copay — 12 visits per year combined",
-        "$10,600 individual / $21,200 family out-of-pocket max (in-network)",
+        "$12,000 individual / $24,000 family out-of-pocket max (in-network)",
         "$0 preventive care and $0 telemedicine (Our Live Doc)",
         "Generic Rx $0 copay; brand-name not covered (patient assistance program available)",
         "Elective surgeries/procedures not covered the first 90 days"
