@@ -57,6 +57,7 @@ const PLANS_DATA = {
   },
     {
       id: "ultimate-epo-3500",
+      hasGap: true,
       program: "amerus-summit",
       category: "major-medical",
       subType: "EPO",
@@ -129,6 +130,7 @@ const PLANS_DATA = {
   },
     {
       id: "ultimate-5k-ppo",
+      hasGap: true,
       program: "amerus-summit",
       category: "major-medical",
       subType: "PPO",

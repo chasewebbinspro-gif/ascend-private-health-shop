@@ -155,6 +155,22 @@ function networkOf(plan) {
   return null;
 }
 
+// PPO or EPO, shown next to the network name (e.g. "Cigna PPO Network").
+// EPO only when the plan itself says EPO; every other network plan here is a PPO network.
+function networkTypeOf(plan) {
+  const t = `${plan.network || ''} ${plan.subType || ''} ${plan.planName || ''} ${(plan.keyBenefits || []).join(' ')}`;
+  return /\bEPO\b/.test(t) ? 'EPO' : 'PPO';
+}
+
+function networkLabel(plan) {
+  const n = networkOf(plan);
+  return n ? `${n} ${networkTypeOf(plan)} Network` : '';
+}
+
+function networkClass(plan) {
+  return 'net-' + (networkOf(plan) || '').toLowerCase().replace(/\s+/g, '-');
+}
+
 function needGroupOf(plan) {
   if (plan.category !== 'major-medical') return null;
   const t = `${plan.subType} ${plan.planName}`;
@@ -220,7 +236,7 @@ function badgesFor(plan) {
     b.push({ text: "Can't be declined", tone: 'good' });
     b.push({ text: 'Membership required', tone: 'warn' });
   }
-  if (plan.gapExplanation) b.push({ text: 'Integrated gap', tone: 'good' });
+  if (plan.gapExplanation || plan.hasGap) b.push({ text: 'Integrated gap', tone: 'good' });
   if (plan.program === 'ameristead' || plan.program === 'ameribenefit') b.push({ text: 'Requires an EIN', tone: 'warn' });
   if (plan.standalone === false) b.push({ text: `Add-on to ${companyOf(plan)} medical`, tone: 'warn' });
   const sl = stateLimitNote(plan);
@@ -299,7 +315,7 @@ function planCardHtml(plan) {
   if (plan.category === 'major-medical') {
     if (plan.deductible !== null && plan.deductible !== undefined) facts.push(`<span><b>${formatMoney(plan.deductible)}</b> deductible</span>`);
     if (plan.outOfPocketMax) facts.push(`<span><b>${formatMoney(plan.outOfPocketMax)}</b> max OOP</span>`);
-    if (networkOf(plan)) facts.push(`<span>${esc(networkOf(plan))} network</span>`);
+    if (networkOf(plan)) facts.push(`<span class="pc-net ${networkClass(plan)}">${esc(networkLabel(plan))}</span>`);
   }
   const badges = badgesFor(plan).map(b => `<span class="pc-badge pc-badge-${b.tone}">${esc(b.text)}</span>`).join('');
   const lines = highlightLines(plan, 2).map(l => `<li>${esc(l)}</li>`).join('');
@@ -581,7 +597,7 @@ function openPlanModal(id) {
   const keyFacts = [];
   if (plan.deductible !== null && plan.deductible !== undefined) keyFacts.push(`<div><strong>${formatMoney(plan.deductible)}</strong><span>deductible</span></div>`);
   if (plan.outOfPocketMax) keyFacts.push(`<div><strong>${formatMoney(plan.outOfPocketMax)}</strong><span>out-of-pocket max</span></div>`);
-  if (networkOf(plan)) keyFacts.push(`<div><strong>${esc(networkOf(plan))}</strong><span>network</span></div>`);
+  if (networkOf(plan)) keyFacts.push(`<div><strong class="pc-net ${networkClass(plan)}">${esc(networkOf(plan))} ${networkTypeOf(plan)}</strong><span>network</span></div>`);
 
   const badges = badgesFor(plan).map(b => `<span class="pc-badge pc-badge-${b.tone}">${esc(b.text)}</span>`).join('');
   const benefits = (plan.keyBenefits || []).filter(b => !/^Rate is/i.test(b)).map(b => `<li>${esc(b)}</li>`).join('');
