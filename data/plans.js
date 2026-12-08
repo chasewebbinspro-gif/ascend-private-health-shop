@@ -20,7 +20,7 @@
 const PLANS_DATA = {
   plans: [
     /* ---- Amerus Summit Health Plans — 2027 lineup, loaded 2026-12-08 (replaces the Ultimate plans).
-       Not yet added (no rates provided): Premier PPO (with $8,700 AME GAP). ---- */
+       ---- */
     {
       id: "premier-epo-1500",
       program: "amerus-summit",
@@ -234,6 +234,53 @@ const PLANS_DATA = {
       brochureUrl: "docs/brochures/premier-epo-6000-hsa-brochure.pdf",
       sbcUrl: "docs/sbc/premier-epo-6000-hsa-sbc.pdf",
       description: "An HSA-qualified Cigna network EPO with a simple design: meet the $6,000 deductible ($12,000 family) and covered in-network care is $0 for the rest of the plan year, including prescriptions, imaging, surgery and hospital stays. Preventive care is free from day one. The family deductible is combined; each person also has their own out-of-pocket limit. In-network only except true emergencies."
+    },
+    {
+      id: "premier-ppo",
+      hasGap: true,
+      program: "amerus-summit",
+      category: "major-medical",
+      subType: "PPO",
+      carrier: "Amerus Summit Health Plans",
+      planName: "Premier PPO",
+      tier: "N/A",
+      network: "Cigna PPO",
+      monthlyPriceIndividual: 949.00,
+      monthlyPriceFamily: 2299.00,
+      rateTiers: [
+        { label: "Member Only", price: 949.00 },
+        { label: "Member + Spouse", price: 1799.00 },
+        { label: "Member + Children", price: 1699.00 },
+        { label: "Family", price: 2299.00 }
+      ],
+      deductible: 0,
+      outOfPocketMax: 0,
+      states: ["ALL"],
+      keyBenefits: [
+        "Cigna PPO network with out-of-network coverage — one card for the PPO and AME GAP, no specialist referral needed",
+        "$0 in-network deductible after GAP — AME GAP pays up to $8,700 per person toward eligible deductible and coinsurance",
+        "$40 primary care / $80 specialist / $60 urgent care copay — deductible doesn't apply",
+        "Labs, imaging, surgery, ER and hospital stays $0 after GAP in-network (up to the $8,700 GAP limit)",
+        "Preventive care, maternity office visits and a yearly child eye exam covered at no charge",
+        "Rx (VerusRx, no deductible): $0 generic, $35/$105 preferred brand, $75/$225 non-preferred; specialty through the VerusRx advocacy team",
+        "Out-of-network: $10,000 / $20,000 deductible, 50% coinsurance, $17,400 / $34,800 out-of-pocket max",
+        "Pre-certification required for imaging, surgery and hospital stays ($500 penalty if not obtained)"
+      ],
+      brochureUrl: "docs/brochures/premier-ppo-brochure.pdf",
+      sbcUrl: "docs/sbc/premier-ppo-sbc.pdf",
+      gapExplanation: {
+        individual: { planDeductible: 5000, gapCovers: 5000, youPay: 0 },
+        family: { planDeductible: 10000, gapCovers: 10000, youPay: 0 },
+        notes: [
+          "AME GAP pays up to $8,700 per person a year toward eligible in-network deductible and coinsurance — the same as the PPO's $8,700 out-of-pocket max",
+          "Copays still apply ($40 primary care, $80 specialist, $60 urgent care, Rx) and aren't paid by the gap",
+          "Penalties, balance bills and excluded services may still be your responsibility"
+        ]
+      },
+      extraDocs: [
+        { label: "How the $8,700 AME GAP works (PDF)", url: "docs/brochures/premier-ppo-gap-explanation.pdf" }
+      ],
+      description: "A Cigna PPO plan paired with AME GAP on one card. The base plan has a $5,000 deductible and 30% coinsurance, but the gap pays up to $8,700 per person toward eligible in-network deductible and coinsurance, so labs, imaging, surgery, ER and hospital care are $0 after GAP. Office, specialist and urgent care visits are flat copays, and out-of-network care is covered at a higher cost share. Coverage period January–December 2027."
     },
     {
       id: "premier-ppo-5000-no-gap",
