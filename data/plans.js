@@ -56,6 +56,53 @@ const PLANS_DATA = {
       description: "A Cigna EPO plan with a low $1,500 deductible ($3,000 family). Office, specialist and urgent care visits are flat copays, and prescriptions, preventive care and virtual visits are covered before the deductible. Labs, imaging, surgery, hospital and ER care are 30% after the deductible, up to a $9,000 / $18,000 out-of-pocket max. In-network coverage only, except emergencies. Coverage period December 1, 2026 – November 30, 2027."
     },
     {
+      id: "premier-epo-3500",
+      hasGap: true,
+      program: "amerus-summit",
+      category: "major-medical",
+      subType: "EPO",
+      carrier: "Amerus Summit Health Plans",
+      planName: "Premier EPO 3500",
+      tier: "N/A",
+      network: "Cigna",
+      monthlyPriceIndividual: 699.95,
+      monthlyPriceFamily: 2149.95,
+      rateTiers: [
+        { label: "Member Only", price: 699.95 },
+        { label: "Member + Spouse", price: 1549.95 },
+        { label: "Member + Children", price: 1449.95 },
+        { label: "Family", price: 2149.95 }
+      ],
+      deductible: 3500,
+      outOfPocketMax: 3500,
+      states: ["ALL"],
+      keyBenefits: [
+        "Cigna EPO network — in-network care only (except emergencies), no specialist referral needed",
+        "Built-in AME GAP pays up to $5,500 of the plan's $9,000 deductible, so $3,500 individual / $7,000 family remains for eligible in-network costs",
+        "$40 primary care / $60 specialist / $75 urgent care copay — deductible doesn't apply",
+        "Preventive care, maternity office visits and a yearly child eye exam covered at no charge",
+        "$500 ER copay; hospital, surgery, imaging and labs apply to the deductible",
+        "Rx (no deductible): $0 generic, $35/$105 preferred brand, $75/$225 non-preferred, $200 specialty",
+        "The plan's $9,000 / $18,000 deductible is also its out-of-pocket max",
+        "Pre-certification required for imaging, surgery and hospital stays"
+      ],
+      brochureUrl: "docs/brochures/premier-epo-3500-brochure.pdf",
+      sbcUrl: "docs/sbc/premier-epo-3500-sbc.pdf",
+      gapExplanation: {
+        individual: { planDeductible: 9000, gapCovers: 5500, youPay: 3500 },
+        family: { planDeductible: 18000, gapCovers: 11000, youPay: 7000 },
+        notes: [
+          "Copays still apply (office visits, urgent care, ER, Rx) and aren't paid by the gap",
+          "Gap pays eligible in-network costs such as hospital stays, outpatient surgery, ER treatment and certain tests",
+          "Family example assumes two members each use the full $5,500; AME caps the family total at 3 times the annual limit"
+        ]
+      },
+      extraDocs: [
+        { label: "How the $5,500 gap benefit works (PDF)", url: "docs/brochures/premier-epo-3500-gap-explanation.pdf" }
+      ],
+      description: "A Cigna EPO plan with a built-in AME GAP benefit. The plan's deductible and out-of-pocket max are $9,000 per person, and the gap pays up to $5,500 of eligible in-network costs, leaving $3,500 ($7,000 family) for you. Doctor, specialist and urgent care visits are flat copays, and prescriptions skip the deductible. In-network coverage only, except emergencies. Coverage period January–December 2027."
+    },
+    {
       id: "premier-epo-5000",
       program: "amerus-summit",
       category: "major-medical",
