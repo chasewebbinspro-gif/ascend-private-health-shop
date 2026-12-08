@@ -20,7 +20,75 @@
 const PLANS_DATA = {
   plans: [
     /* ---- Amerus Summit Health Plans — 2027 lineup, loaded 2026-12-08 (replaces the Ultimate plans).
-       Not yet added (no rates provided): Premier EPO 1500, Premier EPO 5000, Premier PPO (with $8,700 AME GAP). ---- */
+       Not yet added (no rates provided): Premier PPO (with $8,700 AME GAP). ---- */
+    {
+      id: "premier-epo-1500",
+      program: "amerus-summit",
+      category: "major-medical",
+      subType: "EPO",
+      carrier: "Amerus Summit Health Plans",
+      planName: "Premier EPO 1500",
+      tier: "N/A",
+      network: "Cigna",
+      monthlyPriceIndividual: 699.00,
+      monthlyPriceFamily: 1599.00,
+      rateTiers: [
+        { label: "Member Only", price: 699.00 },
+        { label: "Member + Spouse", price: 1199.00 },
+        { label: "Member + Children", price: 1199.00 },
+        { label: "Family", price: 1599.00 }
+      ],
+      deductible: 1500,
+      outOfPocketMax: 9000,
+      states: ["ALL"],
+      keyBenefits: [
+        "Cigna EPO network — in-network care only (except emergencies), no specialist referral needed",
+        "$1,500 individual / $3,000 family deductible; 30% coinsurance after",
+        "$9,000 individual / $18,000 family out-of-pocket max (in-network)",
+        "$50 primary care / $75 specialist / $100 urgent care copay — deductible doesn't apply",
+        "Preventive care and unlimited ConnectedCare virtual visits at $0",
+        "Rx (no deductible): $0 generic, $35 preferred brand, $75 non-preferred, $500 specialty per fill",
+        "Plan pays up to $500 per fill for brand drugs that aren't Essential Health Benefits",
+        "Pre-certification required for imaging, surgery and hospital stays"
+      ],
+      brochureUrl: "docs/brochures/premier-epo-1500-brochure.pdf",
+      sbcUrl: "docs/sbc/premier-epo-1500-sbc.pdf",
+      description: "A Cigna EPO plan with a low $1,500 deductible ($3,000 family). Office, specialist and urgent care visits are flat copays, and prescriptions, preventive care and virtual visits are covered before the deductible. Labs, imaging, surgery, hospital and ER care are 30% after the deductible, up to a $9,000 / $18,000 out-of-pocket max. In-network coverage only, except emergencies. Coverage period December 1, 2026 – November 30, 2027."
+    },
+    {
+      id: "premier-epo-5000",
+      program: "amerus-summit",
+      category: "major-medical",
+      subType: "EPO",
+      carrier: "Amerus Summit Health Plans",
+      planName: "Premier EPO 5000",
+      tier: "N/A",
+      network: "Cigna",
+      monthlyPriceIndividual: 719.00,
+      monthlyPriceFamily: 1499.00,
+      rateTiers: [
+        { label: "Member Only", price: 719.00 },
+        { label: "Member + Spouse", price: 1099.00 },
+        { label: "Member + Children", price: 1099.00 },
+        { label: "Family", price: 1499.00 }
+      ],
+      deductible: 5000,
+      outOfPocketMax: 9000,
+      states: ["ALL"],
+      keyBenefits: [
+        "Cigna EPO network — in-network care only (except emergencies), no specialist referral needed",
+        "$5,000 individual / $10,000 family deductible; 30% coinsurance after",
+        "$9,000 individual / $18,000 family out-of-pocket max (in-network)",
+        "$50 primary care / $75 specialist / $100 urgent care copay — deductible doesn't apply",
+        "Preventive care and unlimited ConnectedCare virtual visits at $0",
+        "Rx (no deductible): $0 generic, $35 preferred brand, $75 non-preferred, $500 specialty per fill",
+        "Plan pays up to $500 per fill for brand drugs that aren't Essential Health Benefits",
+        "Pre-certification required for imaging, surgery and hospital stays"
+      ],
+      brochureUrl: "docs/brochures/premier-epo-5000-brochure.pdf",
+      sbcUrl: "docs/sbc/premier-epo-5000-sbc.pdf",
+      description: "A Cigna EPO plan with a $5,000 deductible ($10,000 family) and set copays for office, specialist and urgent care visits. Prescriptions, preventive care and virtual visits are covered before the deductible. Labs, imaging, surgery, hospital and ER care are 30% after the deductible, up to a $9,000 / $18,000 out-of-pocket max. In-network coverage only, except emergencies. Coverage period December 1, 2026 – November 30, 2027."
+    },
     {
       id: "premier-epo-10000",
       program: "amerus-summit",
