@@ -99,6 +99,11 @@ const PROVIDER_SEARCH = {
     label: 'First Health Provider Search',
     url: 'https://www.myfirsthealth.com',
     steps: ['Visit myfirsthealth.com', 'Click "Start" and search']
+  }],
+  'Anthem BCBS': [{
+    label: 'Anthem Blue Cross Blue Shield Provider Search',
+    url: 'https://www.anthem.com/find-care/',
+    steps: ['Visit anthem.com/find-care', 'Search as a guest and choose Medical', 'Select a PPO / BlueCard plan, then enter your zip code']
   }]
 };
 
@@ -152,6 +157,7 @@ function networkOf(plan) {
   if (n.includes('aetna')) return 'Aetna';
   if (n.includes('phcs')) return 'PHCS';
   if (n.includes('first health')) return 'First Health';
+  if (n.includes('anthem') || n.includes('bcbs')) return 'Anthem BCBS';
   return null;
 }
 
@@ -159,6 +165,7 @@ function networkOf(plan) {
 // EPO only when the plan itself says EPO; every other network plan here is a PPO network.
 function networkTypeOf(plan) {
   const t = `${plan.network || ''} ${plan.subType || ''} ${plan.planName || ''} ${(plan.keyBenefits || []).join(' ')}`;
+  if (/\bRBP\b/.test(plan.subType || '')) return 'Physician';
   return /\bEPO\b/.test(t) ? 'EPO' : 'PPO';
 }
 
@@ -204,6 +211,8 @@ function typeLabel(plan) {
     'High-Deductible PPO': 'Value PPO',
     'Deductible-Value PPO': 'Value PPO (10 visits/yr)',
     'Cigna PPO': 'PPO',
+    'Copay EPO': 'Copay EPO',
+    'RBP': 'Reference-Based Pricing (RBP)',
     'HSA PPO': 'HSA PPO',
     'Major Medical': 'Major Medical PPO',
     'Dental (DHMO)': 'Dental HMO',
