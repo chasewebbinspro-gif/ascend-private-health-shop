@@ -598,6 +598,11 @@ function openPlanModal(id) {
     pricingHtml = rateTableHtml(plan.rateTable);
   } else if (plan.rateTiers && plan.rateTiers.length) {
     pricingHtml = `<div class="price-grid">${plan.rateTiers.map(t => `<div><strong>${formatMoney(t.price)}</strong><span>${esc(t.label)}</span></div>`).join('')}</div>`;
+  } else if (plan.monthlyPriceIndividual === null || plan.monthlyPriceIndividual === undefined) {
+    pricingHtml = `<div class="quote-callout">
+      <strong>Get your personalized quote</strong>
+      <span>Rates for this plan are based on age${/state/i.test(plan.priceNote || '') ? ', state and county' : ''}. Click <b>Talk to an Agent About This Plan</b> below and an agent will get you an exact quote.</span>
+    </div>`;
   } else {
     pricingHtml = `<div class="price-grid">
       <div><strong>${formatMoney(plan.monthlyPriceIndividual)}</strong><span>${plan.monthlyPriceIndividual !== null ? esc(priceUnit(plan)) : esc(plan.priceNote || '')}</span></div>
