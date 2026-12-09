@@ -262,6 +262,14 @@ details.disclaimer-banner summary { font-weight: 500; font-size: 0.8rem; letter-
 /* Network name colors on plan cards & detail view */
 .pc-net { font-weight: 700; }
 .pc-net.net-cigna { color: #0057B8; }
-.pc-net.net-phcs { color: #1E8E3E; }
-.pc-net.net-first-health { color: #0E8C8C; }
-.pc-net.net-anthem-bcbs { color: #1B4F9C; }
+.pc-net.net-phcs { color: #0E7C86; }
+.pc-net.net-first-health { color: #1E8E3E; }
+.pc-net.net-anthem-bcbs { color: #0057B8; }
+/* Network tag on plan cards: solid color so the network stands out
+   (blue = Cigna / Anthem BCBS, green = First Health, teal = PHCS) */
+.pc-facts .pc-net { color: #fff; padding: 3px 9px; letter-spacing: 0.01em; display: inline-block; }
+.pc-facts .pc-net.net-cigna, .pc-facts .pc-net.net-anthem-bcbs { background: #0057B8; color: #fff; }
+.pc-facts .pc-net.net-first-health { background: #1E8E3E; color: #fff; }
+.pc-facts .pc-net.net-phcs { background: #0E7C86; color: #fff; }
+.pc-facts .pc-net.net-aetna { background: #7D3F98; color: #fff; }
+.pc-disclaimer { margin: 10px 0 4px; padding: 8px 10px; font-size: 0.8rem; line-height: 1.4; background: #FBF4E6; border-left: 3px solid #B7862B; color: #5A4418; }

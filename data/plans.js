@@ -2936,6 +2936,7 @@ const PLANS_DATA = {
         "ALL"
       ],
       subType: "RBP",
+      cardDisclaimer: "Reference-based pricing (RBP) plan: hospitals and facilities are not a contracted network and may bill you for charges above 150% of Medicare. Those charges are on top of your cost share and don't count toward your deductible or out-of-pocket max. Use Care Navigation to find a facility with balance-billing protection.",
       carrier: "Sapphire",
       planName: "Sapphire Value",
       network: "Anthem BCBS (physicians)",
@@ -2943,7 +2944,6 @@ const PLANS_DATA = {
       outOfPocketMax: 10600,
       keyBenefits: [
         "Anthem BCBS physician network for doctor visits; open choice of hospitals and facilities (reference-based pricing)",
-        "Facilities may bill above 150% of Medicare — Care Navigation steers you to facilities with balance-billing protection",
         "$6,500 individual / $13,000 family deductible; $10,600 individual out-of-pocket max",
         "$40 primary care, $80 specialist, $100 urgent care; $0 telehealth and $0 non-hospital preventive care",
         "$50 non-hospital lab/X-ray, $350 non-hospital CT/MRI; hospital labs and imaging not covered",
@@ -2966,6 +2966,7 @@ const PLANS_DATA = {
         "ALL"
       ],
       subType: "RBP",
+      cardDisclaimer: "Reference-based pricing (RBP) plan: hospitals and facilities are not a contracted network and may bill you for charges above 150% of Medicare. Those charges are on top of your cost share and don't count toward your deductible or out-of-pocket max. Use Care Navigation to find a facility with balance-billing protection.",
       carrier: "Sapphire",
       planName: "Sapphire Bronze RBP",
       network: "Anthem BCBS (physicians)",
@@ -2973,7 +2974,6 @@ const PLANS_DATA = {
       outOfPocketMax: 8700,
       keyBenefits: [
         "Anthem BCBS physician network for doctor visits; open choice of hospitals and facilities (reference-based pricing)",
-        "Facilities may bill above 150% of Medicare — Care Navigation steers you to facilities with balance-billing protection",
         "$5,000 individual / $10,000 family deductible; $8,700 individual out-of-pocket max",
         "$40 primary care, $80 specialist, $60 urgent care; $0 telehealth and $0 non-hospital preventive care",
         "$50 non-hospital lab/X-ray, $350 non-hospital CT/MRI; hospital labs and imaging not covered",
@@ -2996,6 +2996,7 @@ const PLANS_DATA = {
         "ALL"
       ],
       subType: "RBP",
+      cardDisclaimer: "Reference-based pricing (RBP) plan: hospitals and facilities are not a contracted network and may bill you for charges above 150% of Medicare. Those charges are on top of your cost share and don't count toward your deductible or out-of-pocket max. Use Care Navigation to find a facility with balance-billing protection.",
       carrier: "Sapphire",
       planName: "Sapphire Silver RBP",
       network: "Anthem BCBS (physicians)",
@@ -3003,7 +3004,6 @@ const PLANS_DATA = {
       outOfPocketMax: 8700,
       keyBenefits: [
         "Anthem BCBS physician network for doctor visits; open choice of hospitals and facilities (reference-based pricing)",
-        "Facilities may bill above 150% of Medicare — Care Navigation steers you to facilities with balance-billing protection",
         "$3,500 individual / $7,000 family deductible; $8,700 individual out-of-pocket max",
         "$40 primary care, $80 specialist, $60 urgent care; $0 telehealth and $0 non-hospital preventive care",
         "$50 non-hospital lab/X-ray, $350 non-hospital CT/MRI; hospital labs and imaging not covered",

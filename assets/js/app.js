@@ -246,6 +246,7 @@ function badgesFor(plan) {
     b.push({ text: 'Membership required', tone: 'warn' });
   }
   if (plan.gapExplanation || plan.hasGap) b.push({ text: 'Integrated gap', tone: 'good' });
+  if (/\bRBP\b/.test(plan.subType || '')) b.push({ text: 'Reference-based pricing', tone: 'warn' });
   if (plan.program === 'ameristead' || plan.program === 'ameribenefit') b.push({ text: 'Requires an EIN', tone: 'warn' });
   if (plan.standalone === false) b.push({ text: `Add-on to ${companyOf(plan)} medical`, tone: 'warn' });
   const sl = stateLimitNote(plan);
@@ -340,6 +341,7 @@ function planCardHtml(plan) {
       </div>
       ${facts.length ? `<div class="pc-facts">${facts.join('')}</div>` : ''}
       ${badges ? `<div class="pc-badges">${badges}</div>` : ''}
+      ${plan.cardDisclaimer ? `<p class="pc-disclaimer"><b>Reference-based pricing:</b> hospitals and facilities may bill you above 150% of Medicare, and those charges don't count toward your deductible or out-of-pocket max.</p>` : ''}
       ${lines ? `<ul class="pc-lines">${lines}</ul>` : ''}
       <div class="pc-foot"><span class="pc-more">See details &amp; pricing ›</span></div>
     </article>
@@ -618,6 +620,7 @@ function openPlanModal(id) {
     <h3>${esc(plan.planName)}</h3>
     <p class="carrier">${esc(plan.carrier)}</p>
     ${badges ? `<div class="pc-badges">${badges}</div>` : ''}
+    ${plan.cardDisclaimer ? `<p class="pc-disclaimer">${esc(plan.cardDisclaimer)}</p>` : ''}
     ${keyFacts.length ? `<div class="price-grid key-facts">${keyFacts.join('')}</div>` : ''}
     <div class="modal-block">
       <h4>Monthly pricing</h4>
