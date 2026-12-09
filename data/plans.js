@@ -2845,9 +2845,26 @@ const PLANS_DATA = {
       program: "enroll-prime",
       category: "major-medical",
       tier: "N/A",
-      monthlyPriceIndividual: null,
-      monthlyPriceFamily: null,
-      priceNote: "Quote by request",
+      monthlyPriceIndividual: 899.99,
+      monthlyPriceFamily: 1999.99,
+      rateTiers: [
+        {
+          label: "Member only",
+          price: 899.99
+        },
+        {
+          label: "Member + spouse",
+          price: 1529.99
+        },
+        {
+          label: "Member + child(ren)",
+          price: 1389.99
+        },
+        {
+          label: "Member + family",
+          price: 1999.99
+        }
+      ],
       states: [
         "ALL"
       ],
@@ -2873,9 +2890,26 @@ const PLANS_DATA = {
       program: "enroll-prime",
       category: "major-medical",
       tier: "N/A",
-      monthlyPriceIndividual: null,
-      monthlyPriceFamily: null,
-      priceNote: "Quote by request",
+      monthlyPriceIndividual: 999.99,
+      monthlyPriceFamily: 2199.99,
+      rateTiers: [
+        {
+          label: "Member only",
+          price: 999.99
+        },
+        {
+          label: "Member + spouse",
+          price: 1659.99
+        },
+        {
+          label: "Member + child(ren)",
+          price: 1499.99
+        },
+        {
+          label: "Member + family",
+          price: 2199.99
+        }
+      ],
       states: [
         "ALL"
       ],
@@ -2901,9 +2935,26 @@ const PLANS_DATA = {
       program: "enroll-prime",
       category: "major-medical",
       tier: "N/A",
-      monthlyPriceIndividual: null,
-      monthlyPriceFamily: null,
-      priceNote: "Quote by request",
+      monthlyPriceIndividual: 1149.99,
+      monthlyPriceFamily: 3149.99,
+      rateTiers: [
+        {
+          label: "Member only",
+          price: 1149.99
+        },
+        {
+          label: "Member + spouse",
+          price: 1999.99
+        },
+        {
+          label: "Member + child(ren)",
+          price: 1999.99
+        },
+        {
+          label: "Member + family",
+          price: 3149.99
+        }
+      ],
       states: [
         "ALL"
       ],
@@ -2929,9 +2980,26 @@ const PLANS_DATA = {
       program: "enroll-prime",
       category: "major-medical",
       tier: "N/A",
-      monthlyPriceIndividual: null,
-      monthlyPriceFamily: null,
-      priceNote: "Quote by request",
+      monthlyPriceIndividual: 799.99,
+      monthlyPriceFamily: 1759.99,
+      rateTiers: [
+        {
+          label: "Member only",
+          price: 799.99
+        },
+        {
+          label: "Member + spouse",
+          price: 1344.99
+        },
+        {
+          label: "Member + child(ren)",
+          price: 1229.99
+        },
+        {
+          label: "Member + family",
+          price: 1759.99
+        }
+      ],
       states: [
         "ALL"
       ],
@@ -2959,9 +3027,26 @@ const PLANS_DATA = {
       program: "enroll-prime",
       category: "major-medical",
       tier: "N/A",
-      monthlyPriceIndividual: null,
-      monthlyPriceFamily: null,
-      priceNote: "Quote by request",
+      monthlyPriceIndividual: 869.99,
+      monthlyPriceFamily: 1899.99,
+      rateTiers: [
+        {
+          label: "Member only",
+          price: 869.99
+        },
+        {
+          label: "Member + spouse",
+          price: 1459.99
+        },
+        {
+          label: "Member + child(ren)",
+          price: 1329.99
+        },
+        {
+          label: "Member + family",
+          price: 1899.99
+        }
+      ],
       states: [
         "ALL"
       ],
@@ -2989,9 +3074,26 @@ const PLANS_DATA = {
       program: "enroll-prime",
       category: "major-medical",
       tier: "N/A",
-      monthlyPriceIndividual: null,
-      monthlyPriceFamily: null,
-      priceNote: "Quote by request",
+      monthlyPriceIndividual: 929.99,
+      monthlyPriceFamily: 2079.99,
+      rateTiers: [
+        {
+          label: "Member only",
+          price: 929.99
+        },
+        {
+          label: "Member + spouse",
+          price: 1589.99
+        },
+        {
+          label: "Member + child(ren)",
+          price: 1439.99
+        },
+        {
+          label: "Member + family",
+          price: 2079.99
+        }
+      ],
       states: [
         "ALL"
       ],
