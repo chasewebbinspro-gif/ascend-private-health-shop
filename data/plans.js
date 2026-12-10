@@ -352,40 +352,6 @@ const PLANS_DATA = {
       description: "An HSA-qualified Cigna PPO plan with both in-network and out-of-network coverage. Preventive care is free in-network; most other services are 30% coinsurance after the $6,000 individual / $12,000 family deductible, up to a $7,000 / $14,000 in-network out-of-pocket max. Pairs with a Health Savings Account so you can set aside pre-tax money for medical costs."
     },
     {
-      id: "vl-500-first-health",
-      program: "amerus-summit",
-      category: "major-medical",
-      subType: "First Health Network",
-      carrier: "Amerus Summit Health Plans",
-      planName: "VL 500 EPO – First Health",
-      tier: "N/A",
-      network: "First Health",
-      monthlyPriceIndividual: 588.67,
-      monthlyPriceFamily: 1393.25,
-      rateTiers: [
-        { label: "Member Only", price: 588.67 },
-        { label: "Member + Spouse", price: 1063.45 },
-        { label: "Member + Children", price: 1063.45 },
-        { label: "Family", price: 1393.25 }
-      ],
-      deductible: 500,
-      outOfPocketMax: 10600,
-      states: ["ALL"],
-      keyBenefits: [
-        "First Health EPO network — in-network coverage only, no specialist referral needed",
-        "$500 individual / $1,000 family deductible",
-        "$10,600 individual / $21,200 family out-of-pocket max",
-        "$50 primary care, specialist or urgent care visit after deductible; preventive care $0",
-        "$0 generic prescriptions (retail or mail); brand drugs through patient assistance programs",
-        "After deductible: $1,000 per hospital admission, $250 outpatient surgery facility + $250 surgeon, $250 ER, $500 delivery",
-        "Limits: 3 diagnostic tests and 3 advanced imaging scans a year; 2 ICU and 2 non-ICU hospital stays (5 days each); 16 therapy visits",
-        "Air ambulance is not covered"
-      ],
-      brochureUrl: "docs/brochures/vl-500-first-health-brochure.pdf",
-      sbcUrl: "docs/sbc/vl-500-first-health-sbc.pdf",
-      description: "A visit-limited First Health EPO plan with a low $500 deductible and set copays after the deductible, like $50 for a doctor visit, $250 for the ER and $1,000 per hospital admission. Tests, scans, hospital stays and therapy have yearly limits. In-network coverage only. Coverage period September 1, 2026 – August 31, 2027."
-    },
-    {
       id: "vl-1500-first-health",
       program: "amerus-summit",
       category: "major-medical",
@@ -452,39 +418,6 @@ const PLANS_DATA = {
       brochureUrl: "docs/brochures/vl-1500-phcs-brochure.pdf",
       sbcUrl: "docs/sbc/vl-1500-phcs-sbc.pdf",
       description: "A visit-limited PHCS EPO plan with a $1,500 deductible and set copays after the deductible, like $50 for a doctor visit, $250 for the ER and $1,000 per hospital admission. Tests, scans, hospital stays and therapy have yearly limits. In-network coverage only. Coverage period September 1, 2026 – August 31, 2027."
-    },
-    {
-      id: "phcs",
-      program: "amerus-summit",
-      category: "major-medical",
-      subType: "Limited Benefit",
-      carrier: "Amerus Summit Health Plans",
-      planName: "PHCS Coinsurance Limited Benefit Plan",
-      tier: "N/A",
-      network: "PHCS",
-      monthlyPriceIndividual: 482.95,
-      monthlyPriceFamily: 960.42,
-      rateTiers: [
-        { label: "Individual", price: 482.95 },
-        { label: "Individual + Spouse", price: 737.08 },
-        { label: "Individual + Child(ren)", price: 756.01 },
-        { label: "Family", price: 960.42 }
-      ],
-      deductible: 0,
-      outOfPocketMax: 4000,
-      states: ["ALL"],
-      keyBenefits: [
-        "PHCS provider network",
-        "$0 deductible; 40% member / 60% carrier coinsurance",
-        "$4,000 individual / $8,000 family out-of-pocket max",
-        "$50 primary care / $75 specialist / $75 urgent care copay",
-        "Limited benefits: inpatient 5 days; outpatient facility 2/yr; lab & X-ray 3/yr; MRI/CT 2/yr",
-        "ER: $500 copay + 40%, 2 visits/yr",
-        "Prescription discount card (not an insured drug benefit)"
-      ],
-      brochureUrl: "docs/brochures/phcs-brochure.pdf",
-      sbcUrl: null,
-      description: "A lower-cost limited benefit plan on the PHCS network: $0 deductible, fixed copays for office and urgent care visits, and 40% coinsurance for facility care, with set day and visit limits on hospital, imaging and ER benefits."
     },
     {
       id: "maintenance-plan-high",
