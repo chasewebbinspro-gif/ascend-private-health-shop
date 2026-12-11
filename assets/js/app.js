@@ -22,8 +22,6 @@ const PROGRAMS = [
   { key: 'bright-life', label: 'Bright Life Health & Wellness', audience: 'individual' },
   { key: 'lifex', label: 'LifeX Research Corp', audience: 'individual' },
   { key: 'enroll-prime', label: 'Enroll Prime', audience: 'individual' },
-  { key: 'psm-livelihood-epo', label: 'PSM Livelihood', audience: 'individual' },
-  { key: 'psm-livelihood-ppo', label: 'PSM Livelihood', audience: 'individual' },
   { key: 'ameritas', label: 'Ameritas', audience: 'both' },
   { key: 'solstice', label: 'Solstice Dental & Vision', audience: 'both' },
   { key: 'cigna-dental', label: 'Cigna Dental', audience: 'both' }
