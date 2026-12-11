@@ -1171,32 +1171,33 @@ const PLANS_DATA = {
       planName: "Copay PPO $500",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 429.00,
+      monthlyPriceIndividual: 451.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [429.00, 789.00, 779.00, 1059.00] },
-          { label: "30-44", prices: [489.00, 829.00, 819.00, 1119.00] },
-          { label: "45-54", prices: [519.00, 869.00, 859.00, 1169.00] },
-          { label: "55-64", prices: [569.00, 889.00, 869.00, 1209.00] }
+          { label: "18-29", prices: [451.00, 829.00, 818.00, 1112.00] },
+          { label: "30-44", prices: [514.00, 871.00, 860.00, 1175.00] },
+          { label: "45-54", prices: [545.00, 913.00, 902.00, 1228.00] },
+          { label: "55-64", prices: [598.00, 934.00, 913.00, 1270.00] }
         ]
       },
       deductible: 500,
-      outOfPocketMax: 9200,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "PHCS PPO network — no referral needed for specialists",
-        "$50 copay PCP/specialist/urgent care after deductible",
-        "Out-of-network coverage available (copay + 10% coinsurance after deductible)",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$500 individual / $1,000 family deductible; $12,000 / $24,000 out-of-pocket max; unlimited lifetime benefit",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible",
+        "$50 independent lab and $100 stand-alone imaging copays (deductible doesn't apply); $0 telemedicine through OurLiveDoc",
+        "Set copays after the deductible: $1,000 ER, $2,500 per hospital admission or outpatient surgery, $2,500 delivery",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only"
       ],
       brochureUrl: "docs/brochures/lifex-copay-ppo-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's Copay PPO plan — flat copays for everyday care with out-of-network coverage included. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Copay PPO on the PHCS PPO network: after the $500 deductible, most care is a set copay instead of a percentage, up to a $12,000 / $24,000 out-of-pocket max, with out-of-network coverage. Generic prescriptions are $0. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-copay-ppo-750",
@@ -1207,32 +1208,33 @@ const PLANS_DATA = {
       planName: "Copay PPO $750",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 409.00,
+      monthlyPriceIndividual: 430.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [409.00, 769.00, 759.00, 1039.00] },
-          { label: "30-44", prices: [469.00, 799.00, 789.00, 1089.00] },
-          { label: "45-54", prices: [499.00, 839.00, 829.00, 1149.00] },
-          { label: "55-64", prices: [549.00, 869.00, 849.00, 1169.00] }
+          { label: "18-29", prices: [430.00, 808.00, 797.00, 1091.00] },
+          { label: "30-44", prices: [493.00, 839.00, 829.00, 1144.00] },
+          { label: "45-54", prices: [524.00, 881.00, 871.00, 1207.00] },
+          { label: "55-64", prices: [577.00, 913.00, 892.00, 1228.00] }
         ]
       },
       deductible: 750,
-      outOfPocketMax: 9200,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "PHCS PPO network — no referral needed for specialists",
-        "$50 copay PCP/specialist/urgent care after deductible",
-        "Out-of-network coverage available (copay + 10% coinsurance after deductible)",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$750 individual / $1,500 family deductible; $12,000 / $24,000 out-of-pocket max; unlimited lifetime benefit",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible",
+        "$50 independent lab and $100 stand-alone imaging copays (deductible doesn't apply); $0 telemedicine through OurLiveDoc",
+        "Set copays after the deductible: $1,000 ER, $2,500 per hospital admission or outpatient surgery, $2,500 delivery",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only"
       ],
       brochureUrl: "docs/brochures/lifex-copay-ppo-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's Copay PPO plan — flat copays for everyday care with out-of-network coverage included. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Copay PPO on the PHCS PPO network: after the $750 deductible, most care is a set copay instead of a percentage, up to a $12,000 / $24,000 out-of-pocket max, with out-of-network coverage. Generic prescriptions are $0. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-copay-ppo-1000",
@@ -1243,32 +1245,33 @@ const PLANS_DATA = {
       planName: "Copay PPO $1,000",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 389.00,
+      monthlyPriceIndividual: 409.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [389.00, 749.00, 739.00, 1019.00] },
-          { label: "30-44", prices: [449.00, 779.00, 769.00, 1059.00] },
-          { label: "45-54", prices: [479.00, 819.00, 809.00, 1129.00] },
-          { label: "55-64", prices: [529.00, 849.00, 839.00, 1149.00] }
+          { label: "18-29", prices: [409.00, 787.00, 776.00, 1070.00] },
+          { label: "30-44", prices: [472.00, 818.00, 808.00, 1112.00] },
+          { label: "45-54", prices: [503.00, 860.00, 850.00, 1186.00] },
+          { label: "55-64", prices: [556.00, 892.00, 881.00, 1207.00] }
         ]
       },
       deductible: 1000,
-      outOfPocketMax: 9200,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "PHCS PPO network — no referral needed for specialists",
-        "$50 copay PCP/specialist/urgent care after deductible",
-        "Out-of-network coverage available (copay + 10% coinsurance after deductible)",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$1,000 individual / $2,000 family deductible; $12,000 / $24,000 out-of-pocket max; unlimited lifetime benefit",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible",
+        "$50 independent lab and $100 stand-alone imaging copays (deductible doesn't apply); $0 telemedicine through OurLiveDoc",
+        "Set copays after the deductible: $1,000 ER, $2,500 per hospital admission or outpatient surgery, $2,500 delivery",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only"
       ],
       brochureUrl: "docs/brochures/lifex-copay-ppo-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's Copay PPO plan — flat copays for everyday care with out-of-network coverage included. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Copay PPO on the PHCS PPO network: after the $1,000 deductible, most care is a set copay instead of a percentage, up to a $12,000 / $24,000 out-of-pocket max, with out-of-network coverage. Generic prescriptions are $0. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-copay-ppo-1500",
@@ -1279,32 +1282,33 @@ const PLANS_DATA = {
       planName: "Copay PPO $1,500",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 369.00,
+      monthlyPriceIndividual: 388.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [369.00, 729.00, 719.00, 999.00] },
-          { label: "30-44", prices: [419.00, 759.00, 743.00, 1039.00] },
-          { label: "45-54", prices: [459.00, 809.00, 789.00, 1109.00] },
-          { label: "55-64", prices: [509.00, 839.00, 799.00, 1129.00] }
+          { label: "18-29", prices: [388.00, 766.00, 755.00, 1049.00] },
+          { label: "30-44", prices: [440.00, 797.00, 781.00, 1091.00] },
+          { label: "45-54", prices: [482.00, 850.00, 829.00, 1165.00] },
+          { label: "55-64", prices: [535.00, 881.00, 839.00, 1186.00] }
         ]
       },
       deductible: 1500,
-      outOfPocketMax: 9200,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "PHCS PPO network — no referral needed for specialists",
-        "$50 copay PCP/specialist/urgent care after deductible",
-        "Out-of-network coverage available (copay + 10% coinsurance after deductible)",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$1,500 individual / $3,000 family deductible; $12,000 / $24,000 out-of-pocket max; unlimited lifetime benefit",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible",
+        "$50 independent lab and $100 stand-alone imaging copays (deductible doesn't apply); $0 telemedicine through OurLiveDoc",
+        "Set copays after the deductible: $1,000 ER, $2,500 per hospital admission or outpatient surgery, $2,500 delivery",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only"
       ],
       brochureUrl: "docs/brochures/lifex-copay-ppo-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's lowest-premium Copay PPO plan — flat copays for everyday care with out-of-network coverage included. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Copay PPO on the PHCS PPO network: after the $1,500 deductible, most care is a set copay instead of a percentage, up to a $12,000 / $24,000 out-of-pocket max, with out-of-network coverage. Generic prescriptions are $0. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-dental-ppo-1500",
