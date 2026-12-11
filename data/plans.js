@@ -726,32 +726,33 @@ const PLANS_DATA = {
       planName: "MM $1,000",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 811.00,
+      monthlyPriceIndividual: 844.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [811.00, 1436.00, 1322.00, 2069.00] },
-          { label: "30-44", prices: [837.00, 1487.00, 1368.00, 2145.00] },
-          { label: "45-54", prices: [875.00, 1556.00, 1431.00, 2245.00] },
-          { label: "55-64", prices: [969.00, 1744.00, 1601.00, 2526.00] }
+          { label: "18-29", prices: [844.00, 1494.00, 1375.00, 2152.00] },
+          { label: "30-44", prices: [871.00, 1547.00, 1423.00, 2231.00] },
+          { label: "45-54", prices: [910.00, 1619.00, 1489.00, 2335.00] },
+          { label: "55-64", prices: [1008.00, 1814.00, 1666.00, 2628.00] }
         ]
       },
       deductible: 1000,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "PHCS PPO network — no specialist referral needed",
-        "Unlimited annual maximum benefit",
-        "$25 PCP / $40 specialist / $60 urgent care copay",
-        "$0 copay unlimited telemedicine via OurLiveDoc (primary, urgent care, behavioral health)",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$1,000 individual / $2,000 family deductible in-network; $12,000 / $24,000 out-of-pocket max",
+        "Unlimited annual benefit; 20% coinsurance after the deductible (50% out-of-network)",
+        "$50 primary care, $75 specialist, $125 urgent care and $60 chiropractic copays",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "Prescriptions: $0 preventive, $10 generic, $90 preferred brand, $110 non-preferred, $200 GLP-1 (qualifying members, not for weight loss)"
       ],
       brochureUrl: "docs/brochures/lifex-mm-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's entry-level Major Medical plan on the PHCS PPO network — $1,000 in-network deductible, 20% coinsurance after deductible, unlimited annual benefit. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Major Medical plan on the PHCS PPO network: $1,000 in-network deductible, office visit copays, 20% coinsurance after the deductible and an unlimited annual benefit, with out-of-network coverage. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-mm-2500",
@@ -762,32 +763,33 @@ const PLANS_DATA = {
       planName: "MM $2,500",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 703.00,
+      monthlyPriceIndividual: 732.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [703.00, 1227.00, 1132.00, 1759.00] },
-          { label: "30-44", prices: [725.00, 1270.00, 1194.00, 1823.00] },
-          { label: "45-54", prices: [758.00, 1328.00, 1249.00, 1907.00] },
-          { label: "55-64", prices: [836.00, 1485.00, 1366.00, 2141.00] }
+          { label: "18-29", prices: [732.00, 1277.00, 1178.00, 1830.00] },
+          { label: "30-44", prices: [754.00, 1321.00, 1242.00, 1896.00] },
+          { label: "45-54", prices: [789.00, 1382.00, 1299.00, 1984.00] },
+          { label: "55-64", prices: [870.00, 1545.00, 1421.00, 2227.00] }
         ]
       },
       deductible: 2500,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "PHCS PPO network — no specialist referral needed",
-        "Unlimited annual maximum benefit",
-        "$25 PCP / $40 specialist / $60 urgent care copay",
-        "$0 copay unlimited telemedicine via OurLiveDoc (primary, urgent care, behavioral health)",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$2,500 individual / $5,000 family deductible in-network; $12,000 / $24,000 out-of-pocket max",
+        "Unlimited annual benefit; 20% coinsurance after the deductible (50% out-of-network)",
+        "$50 primary care, $75 specialist, $125 urgent care and $60 chiropractic copays",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "Prescriptions: $0 preventive, $10 generic, $90 preferred brand, $110 non-preferred, $200 GLP-1 (qualifying members, not for weight loss)"
       ],
       brochureUrl: "docs/brochures/lifex-mm-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's mid-tier Major Medical plan on the PHCS PPO network — $2,500 in-network deductible, 20% coinsurance after deductible, unlimited annual benefit. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Major Medical plan on the PHCS PPO network: $2,500 in-network deductible, office visit copays, 20% coinsurance after the deductible and an unlimited annual benefit, with out-of-network coverage. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-mm-3500",
@@ -798,32 +800,33 @@ const PLANS_DATA = {
       planName: "MM $3,500",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 635.00,
+      monthlyPriceIndividual: 661.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [635.00, 1094.00, 1011.00, 1562.00] },
-          { label: "30-44", prices: [679.00, 1213.00, 1111.00, 1660.00] },
-          { label: "45-54", prices: [708.00, 1235.00, 1141.00, 1723.00] },
-          { label: "55-64", prices: [754.00, 1315.00, 1215.00, 1860.00] }
+          { label: "18-29", prices: [661.00, 1138.00, 1052.00, 1625.00] },
+          { label: "30-44", prices: [707.00, 1262.00, 1156.00, 1727.00] },
+          { label: "45-54", prices: [737.00, 1285.00, 1187.00, 1792.00] },
+          { label: "55-64", prices: [785.00, 1368.00, 1264.00, 1935.00] }
         ]
       },
       deductible: 3500,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "PHCS PPO network — no specialist referral needed",
-        "Unlimited annual maximum benefit",
-        "$25 PCP / $40 specialist / $60 urgent care copay",
-        "$0 copay unlimited telemedicine via OurLiveDoc (primary, urgent care, behavioral health)",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$3,500 individual / $7,000 family deductible in-network; $12,000 / $24,000 out-of-pocket max",
+        "Unlimited annual benefit; 20% coinsurance after the deductible (50% out-of-network)",
+        "$50 primary care, $75 specialist, $125 urgent care and $60 chiropractic copays",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "Prescriptions: $0 preventive, $10 generic, $90 preferred brand, $110 non-preferred, $200 GLP-1 (qualifying members, not for weight loss)"
       ],
       brochureUrl: "docs/brochures/lifex-mm-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's lowest-premium Major Medical plan on the PHCS PPO network — $3,500 in-network deductible, 20% coinsurance after deductible, unlimited annual benefit. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Major Medical plan on the PHCS PPO network: $3,500 in-network deductible, office visit copays, 20% coinsurance after the deductible and an unlimited annual benefit, with out-of-network coverage. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-mmplus-4900",
