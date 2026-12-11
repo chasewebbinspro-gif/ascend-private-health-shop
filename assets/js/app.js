@@ -201,6 +201,7 @@ function typeLabel(plan) {
   const map = {
     'LifeX MM': 'Major Medical PPO',
     'LifeX MM+': 'Major Medical PPO',
+    'LifeX HSA': 'HSA-Qualified PPO',
     'LifeX VL': 'Visit-Limited',
     'LifeX Copay PPO': 'Copay PPO',
     'Visit Limit': 'Visit-Limited',

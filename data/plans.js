@@ -829,73 +829,186 @@ const PLANS_DATA = {
       id: "lifex-mmplus-4900",
       program: "lifex",
       category: "major-medical",
-      subType: "LifeX MM+",
+      subType: "LifeX MM",
       carrier: "LifeX Research Corp",
-      planName: "MM+ $4,900",
+      planName: "MM $4,900",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 612.00,
+      monthlyPriceIndividual: 637.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [612.00, 1079.00, 988.00, 1551.00] },
-          { label: "30-44", prices: [630.00, 1116.00, 1021.00, 1606.00] },
-          { label: "45-54", prices: [658.00, 1166.00, 1067.00, 1680.00] },
-          { label: "55-64", prices: [700.00, 1255.00, 1146.00, 1815.00] }
+          { label: "18-29", prices: [637.00, 1123.00, 1028.00, 1614.00] },
+          { label: "30-44", prices: [656.00, 1161.00, 1062.00, 1671.00] },
+          { label: "45-54", prices: [685.00, 1213.00, 1110.00, 1748.00] },
+          { label: "55-64", prices: [728.00, 1306.00, 1192.00, 1888.00] }
         ]
       },
       deductible: 4900,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "High-deductible PHCS PPO plan, HSA-compatible formulary",
-        "Unlimited annual maximum benefit",
-        "$25 PCP / $40 specialist / $60 urgent care copay",
-        "$0 copay unlimited telemedicine via OurLiveDoc (primary, urgent care, behavioral health)",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$4,900 individual / $9,800 family deductible in-network; $12,000 / $24,000 out-of-pocket max",
+        "Unlimited annual benefit; 20% coinsurance after the deductible (50% out-of-network)",
+        "$50 primary care, $75 specialist, $125 urgent care and $60 chiropractic copays",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "Prescriptions: $0 preventive, $10 generic, $90 preferred brand, $110 non-preferred, $200 GLP-1 (qualifying members, not for weight loss)"
       ],
       brochureUrl: "docs/brochures/lifex-mm-plus-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's high-deductible Major Medical Plus plan — $4,900 in-network deductible, HSA-compatible, 20% coinsurance after deductible, unlimited annual benefit. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Major Medical plan on the PHCS PPO network: $4,900 in-network deductible, office visit copays, 20% coinsurance after the deductible and an unlimited annual benefit, with out-of-network coverage. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-mmplus-7250",
       program: "lifex",
       category: "major-medical",
-      subType: "LifeX MM+",
+      subType: "LifeX MM",
       carrier: "LifeX Research Corp",
-      planName: "MM+ $7,250",
+      planName: "MM $7,250",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 521.00,
+      monthlyPriceIndividual: 542.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [521.00, 896.00, 823.00, 1277.00] },
-          { label: "30-44", prices: [535.00, 925.00, 849.00, 1321.00] },
-          { label: "45-54", prices: [559.00, 967.00, 888.00, 1381.00] },
-          { label: "55-64", prices: [591.00, 1037.00, 950.00, 1488.00] }
+          { label: "18-29", prices: [542.00, 932.00, 856.00, 1329.00] },
+          { label: "30-44", prices: [557.00, 962.00, 883.00, 1374.00] },
+          { label: "45-54", prices: [582.00, 1006.00, 924.00, 1437.00] },
+          { label: "55-64", prices: [615.00, 1079.00, 988.00, 1548.00] }
         ]
       },
       deductible: 7250,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "Lowest-premium high-deductible PHCS PPO plan, HSA-compatible formulary",
-        "Unlimited annual maximum benefit",
-        "$25 PCP / $40 specialist / $60 urgent care copay",
-        "$0 copay unlimited telemedicine via OurLiveDoc (primary, urgent care, behavioral health)",
-        "Preventive care covered at $0 copay / $0 deductible"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "$7,250 individual / $14,500 family deductible in-network; $12,000 / $24,000 out-of-pocket max",
+        "Unlimited annual benefit; 20% coinsurance after the deductible (50% out-of-network)",
+        "$50 primary care, $75 specialist, $125 urgent care and $60 chiropractic copays",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "Prescriptions: $0 preventive, $10 generic, $90 preferred brand, $110 non-preferred, $200 GLP-1 (qualifying members, not for weight loss)"
       ],
       brochureUrl: "docs/brochures/lifex-mm-plus-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's lowest-premium high-deductible Major Medical Plus plan — $7,250 in-network deductible, HSA-compatible, 20% coinsurance after deductible, unlimited annual benefit. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's 2027 Major Medical plan on the PHCS PPO network: $7,250 in-network deductible, office visit copays, 20% coinsurance after the deductible and an unlimited annual benefit, with out-of-network coverage. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
+    },
+    {
+      id: "lifex-hsa-3500",
+      program: "lifex",
+      category: "major-medical",
+      subType: "LifeX HSA",
+      carrier: "LifeX Research Corp",
+      planName: "HSA $3,500",
+      tier: "N/A",
+      network: "PHCS PPO",
+      monthlyPriceIndividual: 565.00,
+      monthlyPriceFamily: null,
+      priceUnitLabel: "starting /mo",
+      rateTable: {
+        columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
+        rows: [
+          { label: "18-29", prices: [565.00, 991.00, 907.00, 1421.00] },
+          { label: "30-44", prices: [582.00, 1024.00, 938.00, 1471.00] },
+          { label: "45-54", prices: [608.00, 1071.00, 979.00, 1538.00] },
+          { label: "55-64", prices: [645.00, 1151.00, 1051.00, 1660.00] }
+        ]
+      },
+      deductible: 3500,
+      outOfPocketMax: 8700,
+      states: ["ALL"],
+      keyBenefits: [
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "HSA-qualified: $3,500 individual / $7,000 family deductible; $8,700 / $17,400 out-of-pocket max",
+        "Unlimited annual benefit; office, urgent care and hospital care are 20% after the deductible (50% out-of-network)",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "$25 labs and $100 X-rays after the deductible",
+        "Prescriptions after the deductible: $10 generic, $90 preferred brand, $110 non-preferred; $0 preventive"
+      ],
+      brochureUrl: "docs/brochures/lifex-hsa-brochure.pdf",
+      sbcUrl: null,
+      description: "LifeX Research Corp's 2027 HSA-qualified plan on the PHCS PPO network: $3,500 deductible, then 20% coinsurance up to an $8,700 / $17,400 out-of-pocket max, with an unlimited annual benefit and out-of-network coverage. Pairs with a Health Savings Account. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
+    },
+    {
+      id: "lifex-hsa-5000",
+      program: "lifex",
+      category: "major-medical",
+      subType: "LifeX HSA",
+      carrier: "LifeX Research Corp",
+      planName: "HSA $5,000",
+      tier: "N/A",
+      network: "PHCS PPO",
+      monthlyPriceIndividual: 549.00,
+      monthlyPriceFamily: null,
+      priceUnitLabel: "starting /mo",
+      rateTable: {
+        columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
+        rows: [
+          { label: "18-29", prices: [549.00, 957.00, 877.00, 1371.00] },
+          { label: "30-44", prices: [564.00, 990.00, 906.00, 1419.00] },
+          { label: "45-54", prices: [589.00, 1034.00, 947.00, 1484.00] },
+          { label: "55-64", prices: [626.00, 1110.00, 1016.00, 1601.00] }
+        ]
+      },
+      deductible: 5000,
+      outOfPocketMax: 8700,
+      states: ["ALL"],
+      keyBenefits: [
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "HSA-qualified: $5,000 individual / $10,000 family deductible; $8,700 / $17,400 out-of-pocket max",
+        "Unlimited annual benefit; office, urgent care and hospital care are 20% after the deductible (50% out-of-network)",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "$25 labs and $100 X-rays after the deductible",
+        "Prescriptions after the deductible: $10 generic, $90 preferred brand, $110 non-preferred; $0 preventive"
+      ],
+      brochureUrl: "docs/brochures/lifex-hsa-brochure.pdf",
+      sbcUrl: null,
+      description: "LifeX Research Corp's 2027 HSA-qualified plan on the PHCS PPO network: $5,000 deductible, then 20% coinsurance up to an $8,700 / $17,400 out-of-pocket max, with an unlimited annual benefit and out-of-network coverage. Pairs with a Health Savings Account. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
+    },
+    {
+      id: "lifex-hsa-8300",
+      program: "lifex",
+      category: "major-medical",
+      subType: "LifeX HSA",
+      carrier: "LifeX Research Corp",
+      planName: "HSA $8,300",
+      tier: "N/A",
+      network: "PHCS PPO",
+      monthlyPriceIndividual: 467.00,
+      monthlyPriceFamily: null,
+      priceUnitLabel: "starting /mo",
+      rateTable: {
+        columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
+        rows: [
+          { label: "18-29", prices: [467.00, 773.00, 690.00, 959.00] },
+          { label: "30-44", prices: [519.00, 855.00, 763.00, 1061.00] },
+          { label: "45-54", prices: [540.00, 946.00, 843.00, 1175.00] },
+          { label: "55-64", prices: [582.00, 1047.00, 932.00, 1301.00] }
+        ]
+      },
+      deductible: 8300,
+      outOfPocketMax: 8700,
+      states: ["ALL"],
+      keyBenefits: [
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ), with out-of-network coverage",
+        "HSA-qualified: $8,300 individual / $16,600 family deductible; $8,700 / $17,400 out-of-pocket max",
+        "Unlimited annual benefit; office, urgent care and hospital care are 20% after the deductible (50% out-of-network)",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care and routine prenatal visits",
+        "$25 labs and $100 X-rays after the deductible",
+        "Prescriptions after the deductible: $10 generic, $90 preferred brand, $110 non-preferred; $0 preventive"
+      ],
+      brochureUrl: "docs/brochures/lifex-hsa-brochure.pdf",
+      sbcUrl: null,
+      description: "LifeX Research Corp's 2027 HSA-qualified plan on the PHCS PPO network: $8,300 deductible, then 20% coinsurance up to an $8,700 / $17,400 out-of-pocket max, with an unlimited annual benefit and out-of-network coverage. Pairs with a Health Savings Account. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-vl-500",
@@ -906,32 +1019,34 @@ const PLANS_DATA = {
       planName: "VL $500",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 329.00,
+      monthlyPriceIndividual: 349.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [329.00, 658.00, 648.00, 905.00] },
-          { label: "30-44", prices: [390.00, 699.00, 689.00, 967.00] },
-          { label: "45-54", prices: [421.00, 741.00, 730.00, 1019.00] },
-          { label: "55-64", prices: [473.00, 761.00, 741.00, 1060.00] }
+          { label: "18-29", prices: [349.00, 698.00, 687.00, 960.00] },
+          { label: "30-44", prices: [414.00, 741.00, 731.00, 1026.00] },
+          { label: "45-54", prices: [447.00, 786.00, 774.00, 1081.00] },
+          { label: "55-64", prices: [502.00, 807.00, 786.00, 1124.00] }
         ]
       },
       deductible: 500,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "Lower-premium plan with visit limits: 10 combined PCP/specialist/urgent care visits per year, 12 chiropractic visits",
-        "$50 copay office visits after deductible",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible",
-        "Once plan visit limits are used up, cost sharing beyond them is not capped — read the plan document's visit limits closely"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ)",
+        "$500 individual / $1,000 family deductible; $12,000 / $24,000 out-of-pocket max",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible \u2014 10 combined visits per year",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care",
+        "$500 ER copay after the deductible; $1,000 per hospital admission (2 admissions, 10 days each per year)",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only",
+        "Limited-benefit plan: most services have yearly visit limits, and costs beyond those limits are not capped. Dialysis and organ transplants are not covered"
       ],
       brochureUrl: "docs/brochures/lifex-vl-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's Value Limited plan — a lower-premium PHCS PPO plan with per-service visit limits rather than unlimited coverage. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's Value Limited plan for 2027: a lower-premium PHCS PPO plan with set copays and yearly visit limits instead of unlimited coverage. $500 deductible and a $12,000 / $24,000 out-of-pocket max for covered services within the limits. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-vl-750",
@@ -942,32 +1057,34 @@ const PLANS_DATA = {
       planName: "VL $750",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 308.00,
+      monthlyPriceIndividual: 327.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [308.00, 638.00, 627.00, 885.00] },
-          { label: "30-44", prices: [370.00, 668.00, 658.00, 936.00] },
-          { label: "45-54", prices: [401.00, 710.00, 699.00, 998.00] },
-          { label: "55-64", prices: [452.00, 741.00, 720.00, 1019.00] }
+          { label: "18-29", prices: [327.00, 677.00, 665.00, 939.00] },
+          { label: "30-44", prices: [393.00, 709.00, 698.00, 993.00] },
+          { label: "45-54", prices: [426.00, 753.00, 741.00, 1058.00] },
+          { label: "55-64", prices: [480.00, 786.00, 764.00, 1081.00] }
         ]
       },
       deductible: 750,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "Lower-premium plan with visit limits: 10 combined PCP/specialist/urgent care visits per year, 12 chiropractic visits",
-        "$50 copay office visits after deductible",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible",
-        "Once plan visit limits are used up, cost sharing beyond them is not capped — read the plan document's visit limits closely"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ)",
+        "$750 individual / $1,500 family deductible; $12,000 / $24,000 out-of-pocket max",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible \u2014 10 combined visits per year",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care",
+        "$500 ER copay after the deductible; $1,000 per hospital admission (2 admissions, 10 days each per year)",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only",
+        "Limited-benefit plan: most services have yearly visit limits, and costs beyond those limits are not capped. Dialysis and organ transplants are not covered"
       ],
       brochureUrl: "docs/brochures/lifex-vl-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's Value Limited plan — a lower-premium PHCS PPO plan with per-service visit limits rather than unlimited coverage. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's Value Limited plan for 2027: a lower-premium PHCS PPO plan with set copays and yearly visit limits instead of unlimited coverage. $750 deductible and a $12,000 / $24,000 out-of-pocket max for covered services within the limits. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-vl-1000",
@@ -978,32 +1095,34 @@ const PLANS_DATA = {
       planName: "VL $1,000",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 287.00,
+      monthlyPriceIndividual: 305.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [287.00, 617.00, 607.00, 864.00] },
-          { label: "30-44", prices: [349.00, 648.00, 638.00, 905.00] },
-          { label: "45-54", prices: [380.00, 689.00, 679.00, 977.00] },
-          { label: "55-64", prices: [432.00, 720.00, 710.00, 998.00] }
+          { label: "18-29", prices: [305.00, 655.00, 644.00, 916.00] },
+          { label: "30-44", prices: [370.00, 687.00, 677.00, 960.00] },
+          { label: "45-54", prices: [403.00, 731.00, 720.00, 1036.00] },
+          { label: "55-64", prices: [458.00, 764.00, 753.00, 1058.00] }
         ]
       },
       deductible: 1000,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "Lower-premium plan with visit limits: 10 combined PCP/specialist/urgent care visits per year, 12 chiropractic visits",
-        "$50 copay office visits after deductible",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible",
-        "Once plan visit limits are used up, cost sharing beyond them is not capped — read the plan document's visit limits closely"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ)",
+        "$1,000 individual / $2,000 family deductible; $12,000 / $24,000 out-of-pocket max",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible \u2014 10 combined visits per year",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care",
+        "$500 ER copay after the deductible; $1,000 per hospital admission (2 admissions, 10 days each per year)",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only",
+        "Limited-benefit plan: most services have yearly visit limits, and costs beyond those limits are not capped. Dialysis and organ transplants are not covered"
       ],
       brochureUrl: "docs/brochures/lifex-vl-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's Value Limited plan — a lower-premium PHCS PPO plan with per-service visit limits rather than unlimited coverage. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's Value Limited plan for 2027: a lower-premium PHCS PPO plan with set copays and yearly visit limits instead of unlimited coverage. $1,000 deductible and a $12,000 / $24,000 out-of-pocket max for covered services within the limits. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-vl-1500",
@@ -1014,32 +1133,34 @@ const PLANS_DATA = {
       planName: "VL $1,500",
       tier: "N/A",
       network: "PHCS PPO",
-      monthlyPriceIndividual: 267.00,
+      monthlyPriceIndividual: 284.00,
       monthlyPriceFamily: null,
       priceUnitLabel: "starting /mo",
       rateTable: {
         columns: ["Employee", "Employee + Spouse", "Employee + Child(ren)", "Family"],
         rows: [
-          { label: "18-29", prices: [267.00, 596.00, 586.00, 844.00] },
-          { label: "30-44", prices: [318.00, 627.00, 611.00, 885.00] },
-          { label: "45-54", prices: [359.00, 679.00, 658.00, 957.00] },
-          { label: "55-64", prices: [411.00, 710.00, 668.00, 977.00] }
+          { label: "18-29", prices: [284.00, 632.00, 622.00, 895.00] },
+          { label: "30-44", prices: [338.00, 665.00, 648.00, 939.00] },
+          { label: "45-54", prices: [381.00, 720.00, 698.00, 1015.00] },
+          { label: "55-64", prices: [436.00, 753.00, 709.00, 1036.00] }
         ]
       },
       deductible: 1500,
-      outOfPocketMax: 10600,
+      outOfPocketMax: 12000,
       states: ["ALL"],
       keyBenefits: [
-        "Rate is age-banded and varies by household tier — see the full pricing table",
-        "Lowest-premium visit-limited plan: 10 combined PCP/specialist/urgent care visits per year, 12 chiropractic visits",
-        "$50 copay office visits after deductible",
-        "$0 copay unlimited telemedicine via OurLiveDoc",
-        "Preventive care covered at $0 copay / $0 deductible",
-        "Once plan visit limits are used up, cost sharing beyond them is not capped — read the plan document's visit limits closely"
+        "Rate is age-banded and varies by household tier \u2014 see the full pricing table",
+        "PHCS PPO network (MagnaCare available in NY and NJ)",
+        "$1,500 individual / $3,000 family deductible; $12,000 / $24,000 out-of-pocket max",
+        "$50 primary care, $75 specialist and $100 urgent care copays after the deductible \u2014 10 combined visits per year",
+        "$0 telemedicine and behavioral health through OurLiveDoc; $0 preventive care",
+        "$500 ER copay after the deductible; $1,000 per hospital admission (2 admissions, 10 days each per year)",
+        "Generic and preventive prescriptions $0; brand-name and specialty drugs through patient assistance programs only",
+        "Limited-benefit plan: most services have yearly visit limits, and costs beyond those limits are not capped. Dialysis and organ transplants are not covered"
       ],
       brochureUrl: "docs/brochures/lifex-vl-brochure.pdf",
       sbcUrl: null,
-      description: "LifeX Research Corp's Value Limited plan — a lower-premium PHCS PPO plan with per-service visit limits rather than unlimited coverage. Rate shown is the starting price (age 18-29, Employee only) — see the full age/tier pricing table."
+      description: "LifeX Research Corp's Value Limited plan for 2027: a lower-premium PHCS PPO plan with set copays and yearly visit limits instead of unlimited coverage. $1,500 deductible and a $12,000 / $24,000 out-of-pocket max for covered services within the limits. Rate shown is the starting price (age 18-29, Employee only); see the full age/tier pricing table."
     },
     {
       id: "lifex-copay-ppo-500",
